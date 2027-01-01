@@ -1,0 +1,31 @@
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Cocotb and Icarus outputs
+sim_build/
+results.xml
+waveforms/*.vcd
+
+# Other simulator-generated files
+xsim.dir/
+xvlog.log
+xvlog.pb
+*.wlf
+transcript
+modelsim.ini
+
+# Common generated simulation directories
+simv
+simv.daidir/
+csrc/
+INCA_libs/
+xcelium.d/
+
+# Local run log
+tpu_run.log
